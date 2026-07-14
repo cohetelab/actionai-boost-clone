@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>리더보드 · ActionAI Boost</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <button class="icon-btn menu-btn" aria-label="menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <a class="brand" href="index.html">
+    <span class="logo">A</span>
+    <span>ActionAI Boost<small>underdogs · actionai.asia</small></span>
+  </a>
+  <div class="search">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" placeholder="커뮤니티 검색…">
+  </div>
+  <div class="nav-right">
+    <button class="icon-btn" id="themeToggle" aria-label="테마 전환" title="라이트/다크 전환">
+      <svg class="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <button class="icon-btn" aria-label="notifications"><span class="dot"></span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+    </button>
+    <a class="cta" href="#" data-open-write>글쓰기</a>
+    <img class="avatar" alt="me" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='34' height='34'><rect width='34' height='34' fill='%235b4df0'/><text x='17' y='23' font-size='15' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>나</text></svg>">
+  </div>
+</header>
+
+<div class="shell two">
+
+  <aside class="col-left col-sticky">
+    <div class="side-head">둘러보기</div>
+    <a class="nav-item" href="index.html"><span class="em">🏠</span> 피드 <span class="badge">12</span></a>
+    <a class="nav-item" href="onboarding.html"><span class="em">🧭</span> 시작하기</a>
+    <a class="nav-item" href="events.html"><span class="em">📅</span> 이벤트</a>
+    <a class="nav-item" href="members.html"><span class="em">👥</span> 멤버 <span class="badge">1.2k</span></a>
+    <a class="nav-item active" href="leaderboard.html"><span class="em">🏆</span> 리더보드</a>
+    <div class="side-head">스페이스</div>
+    <a class="nav-item" href="space.html?s=notice"><span class="em">📢</span> 공지사항</a>
+    <a class="nav-item" href="space.html?s=free"><span class="em">💬</span> 자유 토론 <span class="badge">8</span></a>
+    <a class="nav-item" href="space.html?s=build"><span class="em">🚀</span> 빌드 로그</a>
+    <a class="nav-item" href="space.html?s=qna"><span class="em">❓</span> Q&amp;A</a>
+    <a class="nav-item" href="space.html?s=partner"><span class="em">🤝</span> 파트너 찾기</a>
+    <a class="nav-item" href="space.html?s=idea"><span class="em">💡</span> 아이디어 공유</a>
+  </aside>
+
+  <main class="col-center">
+    <div class="page-head">
+      <h1>리더보드</h1>
+      <p>기여할수록 오르는 포인트 — 게시글·댓글·좋아요·출시로 쌓여요</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="fb active">이번 주</button>
+      <button class="fb">이번 달</button>
+      <button class="fb">전체</button>
+    </div>
+
+    <!-- podium -->
+    <div class="lb-podium">
+      <div class="podium p2">
+        <span class="medal">🥈</span>
+        <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='56'><rect width='56' height='56' fill='%23ec4899'/><text x='28' y='37' font-size='22' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>H</text></svg>">
+        <div class="pn">Harin Cho</div>
+        <div class="pp">980p</div>
+        <div class="pl">빌더 · Lv.6</div>
+      </div>
+      <a class="podium p1" href="profile.html" style="color:inherit">
+        <span class="medal">👑</span>
+        <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='68' height='68'><rect width='68' height='68' fill='%23f59e0b'/><text x='34' y='45' font-size='27' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>지</text></svg>">
+        <div class="pn">김지원</div>
+        <div class="pp">1,240p</div>
+        <div class="pl">빌더 · Lv.7</div>
+      </a>
+      <div class="podium p3">
+        <span class="medal">🥉</span>
+        <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='56'><rect width='56' height='56' fill='%235b4df0'/><text x='28' y='37' font-size='22' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>도</text></svg>">
+        <div class="pn">이도현</div>
+        <div class="pp">910p</div>
+        <div class="pl">빌더 · Lv.6</div>
+      </div>
+    </div>
+
+    <!-- table -->
+    <div class="lb-table">
+      <div class="lb-row">
+        <div class="lb-rank">4</div>
+        <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='38' height='38'><rect width='38' height='38' fill='%230ea5e9'/><text x='19' y='25' font-size='15' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>서</text></svg>">
+        <div class="lb-info"><div class="lb-name">박서연</div><div class="lb-sub">빌더 · Lv.5</div></div>
+        <div class="lb-bar"><span style="width:58%"></span></div>
+        <div class="lb-pts">720p</div>
+      </div>
+      <div class="lb-row">
+        <div class="lb-rank">5</div>
+        <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='38' height='38'><rect width='38' height='38' fill='%2314b8a6'/><text x='19' y='25' font-size='13' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>Ray</text></svg>">
+        <div class="lb-info"><div class="lb-name">Ray Lim</div><div class="lb-sub">빌더 · Lv.5</div></div>
+        <div class="lb-bar"><span style="width:52%"></span></div>
+        <div class="lb-pts">640p</div>
+      </div>
+      <div class="lb-row">
+        <div class="lb-rank">6</div>
+        <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='38' height='38'><rect width='38' height='38' fill='%23ef4444'/><text x='19' y='25' font-size='15' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>유</text></svg>">
+        <div class="lb-info"><div class="lb-name">한유진</div><div class="lb-sub">빌더 · Lv.4</div></div>
+        <div class="lb-bar"><span style="width:44%"></span></div>
+        <div class="lb-pts">540p</div>
+      </div>
+      <div class="lb-row me">
+        <div class="lb-rank">7</div>
+        <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='38' height='38'><rect width='38' height='38' fill='%235b4df0'/><text x='19' y='25' font-size='15' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>나</text></svg>">
+        <div class="lb-info"><div class="lb-name">나 (내 순위)</div><div class="lb-sub">빌더 · Lv.4</div></div>
+        <div class="lb-bar"><span style="width:40%"></span></div>
+        <div class="lb-pts">490p</div>
+      </div>
+      <div class="lb-row">
+        <div class="lb-rank">8</div>
+        <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='38' height='38'><rect width='38' height='38' fill='%238b5cf6'/><text x='19' y='25' font-size='15' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>민</text></svg>">
+        <div class="lb-info"><div class="lb-name">정민재</div><div class="lb-sub">신규</div></div>
+        <div class="lb-bar"><span style="width:26%"></span></div>
+        <div class="lb-pts">310p</div>
+      </div>
+    </div>
+
+    <div class="widget" style="margin-top:16px">
+      <h3>💡 포인트 얻는 법</h3>
+      <div class="stat-row"><span class="k">게시글 작성</span><span class="v">+10p</span></div>
+      <div class="stat-row"><span class="k">댓글 작성</span><span class="v">+3p</span></div>
+      <div class="stat-row"><span class="k">좋아요 받기</span><span class="v">+1p</span></div>
+      <div class="stat-row"><span class="k">제품 출시 인증</span><span class="v">+100p</span></div>
+      <div class="stat-row"><span class="k">라이브 참석</span><span class="v">+20p</span></div>
+    </div>
+
+  </main>
+</div>
+
+<!-- WRITE MODAL -->
+<div class="modal-overlay" id="writeModal">
+  <div class="modal">
+    <div class="modal-head"><h3>새 게시글</h3><button class="x" data-close-write aria-label="닫기">×</button></div>
+    <div class="modal-body">
+      <div class="field"><label>스페이스</label><select><option>💬 자유 토론</option><option>🚀 빌드 로그</option><option>❓ Q&amp;A</option><option>🤝 파트너 찾기</option><option>💡 아이디어 공유</option></select></div>
+      <div class="field"><label>제목</label><input type="text" placeholder="제목을 입력하세요"></div>
+      <div class="field"><label>내용</label><textarea placeholder="무엇을 공유하고 싶으신가요?"></textarea></div>
+      <div class="field"><label>태그</label><input type="text" placeholder="쉼표로 구분 (예: 노코드, MRR)"></div>
+    </div>
+    <div class="modal-foot">
+      <div class="tools"><button title="이미지">🖼️</button><button title="링크">🔗</button><button title="이모지">😊</button></div>
+      <button class="submit" data-close-write>게시하기</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

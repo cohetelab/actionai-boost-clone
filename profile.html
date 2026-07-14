@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>김지원 · ActionAI Boost</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <button class="icon-btn menu-btn" aria-label="menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <a class="brand" href="index.html">
+    <span class="logo">A</span>
+    <span>ActionAI Boost<small>underdogs · actionai.asia</small></span>
+  </a>
+  <div class="search">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" placeholder="커뮤니티 검색…">
+  </div>
+  <div class="nav-right">
+    <button class="icon-btn" id="themeToggle" aria-label="테마 전환" title="라이트/다크 전환">
+      <svg class="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <button class="icon-btn" aria-label="notifications"><span class="dot"></span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+    </button>
+    <a class="cta" href="#" data-open-write>글쓰기</a>
+    <img class="avatar" alt="me" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='34' height='34'><rect width='34' height='34' fill='%235b4df0'/><text x='17' y='23' font-size='15' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>나</text></svg>">
+  </div>
+</header>
+
+<div class="shell two">
+
+  <aside class="col-left col-sticky">
+    <div class="side-head">둘러보기</div>
+    <a class="nav-item" href="index.html"><span class="em">🏠</span> 피드 <span class="badge">12</span></a>
+    <a class="nav-item" href="onboarding.html"><span class="em">🧭</span> 시작하기</a>
+    <a class="nav-item" href="events.html"><span class="em">📅</span> 이벤트</a>
+    <a class="nav-item" href="members.html"><span class="em">👥</span> 멤버 <span class="badge">1.2k</span></a>
+    <a class="nav-item" href="leaderboard.html"><span class="em">🏆</span> 리더보드</a>
+    <div class="side-head">스페이스</div>
+    <a class="nav-item" href="space.html?s=notice"><span class="em">📢</span> 공지사항</a>
+    <a class="nav-item" href="space.html?s=free"><span class="em">💬</span> 자유 토론 <span class="badge">8</span></a>
+    <a class="nav-item" href="space.html?s=build"><span class="em">🚀</span> 빌드 로그</a>
+    <a class="nav-item" href="space.html?s=qna"><span class="em">❓</span> Q&amp;A</a>
+    <a class="nav-item" href="space.html?s=partner"><span class="em">🤝</span> 파트너 찾기</a>
+    <a class="nav-item" href="space.html?s=idea"><span class="em">💡</span> 아이디어 공유</a>
+  </aside>
+
+  <main class="col-center">
+    <a class="crumb" href="members.html">← 멤버로 돌아가기</a>
+
+    <div class="prof-cover"></div>
+    <div class="prof-head">
+      <div class="prof-top">
+        <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96'><rect width='96' height='96' fill='%23f59e0b'/><text x='48' y='64' font-size='40' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>지</text></svg>">
+        <div class="prof-actions">
+          <button>💬 메시지</button>
+          <button class="follow" data-following="0" onclick="this.dataset.following=this.dataset.following==='1'?(this.textContent='+ 팔로우','0'):(this.textContent='✓ 팔로잉','1')">+ 팔로우</button>
+        </div>
+      </div>
+      <div class="prof-name">김지원 <span class="p-role">빌더</span></div>
+      <div class="prof-role">Lv.7 · 이번 주 리더보드 1위 👑</div>
+      <div class="prof-bio">뉴스레터 요약 봇 만드는 1인 창업자. 노코드로 빠르게 만들고 파는 걸 좋아합니다. 현재 MRR $420 → 목표 $2,000. 서울에서 원격으로 일해요. ☕</div>
+      <div class="prof-stats">
+        <div class="ps"><b>48</b><span>게시글</span></div>
+        <div class="ps"><b>210</b><span>팔로워</span></div>
+        <div class="ps"><b>96</b><span>팔로잉</span></div>
+        <div class="ps"><b>1,240</b><span>포인트</span></div>
+      </div>
+      <div class="badge-row">
+        <span class="b-badge">🏅 웰컴 완주</span>
+        <span class="b-badge">🔥 7일 연속</span>
+        <span class="b-badge">💸 첫 매출</span>
+        <span class="b-badge">🚀 제품 출시</span>
+        <span class="b-badge">👑 주간 1위</span>
+      </div>
+    </div>
+
+    <div class="prof-tabs">
+      <button class="prof-tab active" data-tab="posts">게시글</button>
+      <button class="prof-tab" data-tab="badges">뱃지</button>
+      <button class="prof-tab" data-tab="about">소개</button>
+    </div>
+
+    <!-- posts panel -->
+    <div data-tabpanel="posts">
+      <a class="post" href="post.html">
+        <div class="post-head">
+          <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='42' height='42'><rect width='42' height='42' fill='%23f59e0b'/><text x='21' y='28' font-size='18' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>지</text></svg>">
+          <div>
+            <div class="p-name">김지원</div>
+            <div class="p-meta"><span class="p-space">빌드 로그</span> · 5시간 전</div>
+          </div>
+          <span class="more">⋯</span>
+        </div>
+        <div class="p-title">노코드로 만든 뉴스레터 요약 봇, 3주 만에 MRR $420 찍었습니다 🎉</div>
+        <div class="p-body"><p>부트캠프 배운 대로 랜딩 먼저 만들고 대기자 모은 다음 만들었어요. 어제 완전 콜드 유저 첫 결제가 들어와서 너무 신기하네요.</p></div>
+        <div class="p-actions">
+          <button class="act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.35-10-8.5C.5 9 2 5.5 5.5 5.5c2 0 3.5 1.2 4.5 2.5 1-1.3 2.5-2.5 4.5-2.5C22 5.5 23.5 9 22 12.5 19.5 16.65 12 21 12 21z"/></svg> 96</button>
+          <button class="act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> 31 댓글</button>
+        </div>
+      </a>
+
+      <a class="post" href="post.html">
+        <div class="post-head">
+          <img class="avatar" alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='42' height='42'><rect width='42' height='42' fill='%23f59e0b'/><text x='21' y='28' font-size='18' fill='white' text-anchor='middle' font-family='sans-serif' font-weight='bold'>지</text></svg>">
+          <div>
+            <div class="p-name">김지원</div>
+            <div class="p-meta"><span class="p-space">자유 토론</span> · 3일 전</div>
+          </div>
+          <span class="more">⋯</span>
+        </div>
+        <div class="p-title">대기자 랜딩페이지 전환율 올린 3가지 실험 공유</div>
+        <div class="p-body"><p>헤드라인, CTA 문구, 소셜프루프 위치를 각각 바꿔봤더니 전환율이 2.1% → 5.4%로 올랐어요. 자세한 before/after 정리했습니다.</p></div>
+        <div class="p-actions">
+          <button class="act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.35-10-8.5C.5 9 2 5.5 5.5 5.5c2 0 3.5 1.2 4.5 2.5 1-1.3 2.5-2.5 4.5-2.5C22 5.5 23.5 9 22 12.5 19.5 16.65 12 21 12 21z"/></svg> 143</button>
+          <button class="act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> 58 댓글</button>
+        </div>
+      </a>
+    </div>
+
+    <!-- badges panel -->
+    <div data-tabpanel="badges" style="display:none">
+      <div class="member-grid">
+        <div class="member-card"><div style="font-size:44px">🏅</div><div class="mc-name">웰컴 완주</div><div class="mc-bio">온보딩 5단계 완료</div></div>
+        <div class="member-card"><div style="font-size:44px">🔥</div><div class="mc-name">7일 연속</div><div class="mc-bio">7일 연속 활동</div></div>
+        <div class="member-card"><div style="font-size:44px">💸</div><div class="mc-name">첫 매출</div><div class="mc-bio">첫 유료 결제 달성</div></div>
+        <div class="member-card"><div style="font-size:44px">🚀</div><div class="mc-name">제품 출시</div><div class="mc-bio">제품 출시 인증</div></div>
+        <div class="member-card"><div style="font-size:44px">👑</div><div class="mc-name">주간 1위</div><div class="mc-bio">주간 리더보드 1위</div></div>
+        <div class="member-card" style="opacity:.4"><div style="font-size:44px">🎯</div><div class="mc-name">MRR $1K</div><div class="mc-bio">아직 미달성</div></div>
+      </div>
+    </div>
+
+    <!-- about panel -->
+    <div data-tabpanel="about" style="display:none">
+      <div class="post">
+        <div class="p-title" style="font-size:15px">🛠️ 만들고 있는 것</div>
+        <div class="p-body"><p>뉴스레터 요약 봇 — 긴 뉴스레터를 3줄로 요약해 매일 아침 보내주는 서비스. 현재 유료 구독자 확보 중.</p></div>
+      </div>
+      <div class="post">
+        <div class="p-title" style="font-size:15px">💬 관심 분야</div>
+        <div class="p-tags"><span class="chip"># 노코드</span><span class="chip"># 뉴스레터</span><span class="chip"># 그로스</span><span class="chip"># LLM</span><span class="chip"># 랜딩최적화</span></div>
+      </div>
+      <div class="post">
+        <div class="p-title" style="font-size:15px">🔗 링크</div>
+        <div class="p-body"><p>🌐 jiwon.build · 🐦 @jiwon_makes · 📮 hello@jiwon.build</p></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- WRITE MODAL -->
+<div class="modal-overlay" id="writeModal">
+  <div class="modal">
+    <div class="modal-head"><h3>새 게시글</h3><button class="x" data-close-write aria-label="닫기">×</button></div>
+    <div class="modal-body">
+      <div class="field"><label>스페이스</label><select><option>💬 자유 토론</option><option>🚀 빌드 로그</option><option>❓ Q&amp;A</option><option>🤝 파트너 찾기</option><option>💡 아이디어 공유</option></select></div>
+      <div class="field"><label>제목</label><input type="text" placeholder="제목을 입력하세요"></div>
+      <div class="field"><label>내용</label><textarea placeholder="무엇을 공유하고 싶으신가요?"></textarea></div>
+      <div class="field"><label>태그</label><input type="text" placeholder="쉼표로 구분 (예: 노코드, MRR)"></div>
+    </div>
+    <div class="modal-foot">
+      <div class="tools"><button title="이미지">🖼️</button><button title="링크">🔗</button><button title="이모지">😊</button></div>
+      <button class="submit" data-close-write>게시하기</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
